@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Công Tác Đội Số Hóa",
+  "description": "Ứng dụng quản lý hồ sơ chuyên môn công tác Đội TNTP Hồ Chí Minh cấp Tiểu học đa điểm trường (Điểm chính và các Phân hiệu), tích hợp Google Sheets và Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
